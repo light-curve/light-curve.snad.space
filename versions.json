@@ -1,17 +1,7 @@
 [
   {
-    "version": "latest",
-    "title": "latest",
-    "aliases": []
-  },
-  {
-    "version": "dev",
-    "title": "dev",
-    "aliases": []
-  },
-  {
-    "version": "pr879",
-    "title": "pr879",
+    "version": "pr900",
+    "title": "pr900",
     "aliases": []
   },
   {
@@ -20,8 +10,18 @@
     "aliases": []
   },
   {
-    "version": "pr900",
-    "title": "pr900",
+    "version": "pr879",
+    "title": "pr879",
+    "aliases": []
+  },
+  {
+    "version": "latest",
+    "title": "latest",
+    "aliases": []
+  },
+  {
+    "version": "dev",
+    "title": "dev",
     "aliases": []
   }
 ]
